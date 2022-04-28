@@ -1,1 +1,1 @@
-Welcome to the ICNN wiki!
+Welcome to the Intellinet wiki!
