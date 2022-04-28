@@ -16,7 +16,7 @@ being in the bio-tech field, there is huge potential for co marketing opportunit
 parsia is a computer science student at cal state east bay, having foundational experience in software programming, experience in languages like c++, java, python. parsia took interest in Artificial intelligence after taking a AI course and seeing how intelligent agents are progressively being used in everyday life in multiple fields. he founded Intellinet in hopes of creating an intelligent neural network that would be capable of advanced and scientific feature detection that can perform autonomous task with precise results for researchers and medical experts in the industry.
 
 
-# our 3-5 year strategy
+# Business Strategy
 our initial strategy is to create an early alpha build of our intelligent network software , once tested by our company developers, we deploy our software to a list of renown California universities known for their scientific research. in order for them to build and test the software, and receive user feedback from both students and professors.
 
 Tesla case study: https://medium.com/@ashleylobo98/a-case-study-on-tesla-the-worlds-most-exciting-automobile-company-535fe9dafd30
