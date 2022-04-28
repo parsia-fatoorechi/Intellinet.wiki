@@ -1,6 +1,5 @@
 Welcome to the Intellinet wiki!
  
- 
 # Intellinet 
 intellinet is an AI based software company aimed to aid scientists and researchers worldwide with the tools to enhance and further humanity. 
 
