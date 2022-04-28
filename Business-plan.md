@@ -21,21 +21,29 @@ our initial strategy is to create an early alpha build of our intelligent networ
 
 Tesla case study: https://medium.com/@ashleylobo98/a-case-study-on-tesla-the-worlds-most-exciting-automobile-company-535fe9dafd30
 
+objective: 
+To produce a specific neural network powered application or predictive model that generates recognizable new revenue for the company.
 key results:
-onboard all 10 UC's and CSU's for testing and feedback during the first year
+onboard all 10 UC's and 23 CSU's for testing and feedback.
+meet with biology department directors for all uc's and csu's 
 
 objective:
-continuous patching and bug fixes, always up to date
+receive government funding by second year for continuous integration and subscription based revenue.
 key results:
- surveying reports and bug crashes, 
+meet with at least 3 pharmaceutical companies in order to pursue partnership deals.
+onboard all 10 UC's and 23 CSU's for testing and feedback.
+meet with biology department directors for all uc's and csu's.
 
-objective: strengthening developer-consumer communication
 
-key result: collecting results from 
+objective: strengthening consumer-developer communication
+key result: collecting and assessing results from surveys conducted to for consumer satisfaction level.
+ 
+objective: create opportunities that will help the company and services go global
+key results: expanding reach overseas, reaching 1 major university in the continents of Europe, Asia, South America and Australia.
 
 
 ## our company slogan
-intellinet, where learning never stops.
+Intellinet, where learning never stops.
 
 
 
