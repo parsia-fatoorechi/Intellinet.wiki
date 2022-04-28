@@ -19,7 +19,7 @@ parsia is a computer science student at cal state east bay, having foundational 
 # Business Strategy
 our initial strategy is to create an early alpha build of our intelligent network software , once tested by our company developers, we deploy our software to a list of renown California universities known for their scientific research. in order for them to build and test the software, and receive user feedback from both students and professors.
 
-Tesla case study: https://medium.com/@ashleylobo98/a-case-study-on-tesla-the-worlds-most-exciting-automobile-company-535fe9dafd30
+Tesla autopilot case study: https://medium.com/@ashleylobo98/a-case-study-on-tesla-the-worlds-most-exciting-automobile-company-535fe9dafd30
 
 objective: 
 To produce a specific neural network powered application or predictive model that generates recognizable new revenue for the company.
