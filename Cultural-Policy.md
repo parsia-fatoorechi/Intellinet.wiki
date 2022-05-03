@@ -5,9 +5,9 @@ Intellinet is aimed to create software that not only improves humanity for the g
 
 Science has always driven humanity to improve, and the everlasting desire to innovate and invent, has brought us to this very moment, technology today is becoming a bigger part of the world and is important to embrace in our daily lives. 
 
-Benefit to society
-Science oriented
-Precision 
-cure for illness  
-Enhanced analysis
-Increased lifespan
+Benefit to society,
+ Science oriented,
+ Precision,
+ cure for illness, 
+ Enhanced analysis,
+ Increased lifespan
